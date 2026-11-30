@@ -1,0 +1,7 @@
+Copy your 5 WhatsApp voice notes into this folder and rename them in time order:
+
+WhatsApp Audio 2026-11-30 at 3.11.14 PM.ogg      -> voice1.ogg
+WhatsApp Audio 2026-11-30 at 3.11.15 PM (1).ogg  -> voice2.ogg
+WhatsApp Audio 2026-11-30 at 3.11.15 PM.ogg      -> voice3.ogg
+WhatsApp Audio 2026-11-30 at 3.11.16 PM (1).ogg  -> voice4.ogg
+WhatsApp Audio 2026-11-30 at 3.11.16 PM.ogg      -> voice5.ogg
